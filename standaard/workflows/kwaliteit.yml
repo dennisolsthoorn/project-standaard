@@ -25,7 +25,7 @@ jobs:
     # @v1 volgt automatisch de nieuwste v1.x van de standaard. Wil je elke
     # update eerst als Dependabot-PR zien, pin dan op de commit-SHA van een
     # release, met de versie als commentaar (bijvoorbeeld "# v1.0.0").
-    uses: sjuppuh/project-standaard/.github/workflows/kwaliteit.yml@v1
+    uses: dennisolsthoorn/project-standaard/.github/workflows/kwaliteit.yml@v1
     permissions:
       contents: read
     with:

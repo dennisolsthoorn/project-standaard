@@ -109,7 +109,7 @@ Kopieer [`standaard/workflows/kwaliteit.yml`](standaard/workflows/kwaliteit.yml)
 jobs:
   kwaliteit:
     name: Kwaliteit
-    uses: sjuppuh/project-standaard/.github/workflows/kwaliteit.yml@v1
+    uses: dennisolsthoorn/project-standaard/.github/workflows/kwaliteit.yml@v1
     permissions:
       contents: read
     with:
@@ -133,7 +133,7 @@ Zet alleen de inputs die afwijken van de standaard. Zet je een check uit, schrij
 Vanuit de root van het project kan dat ook in één keer. Let op: dit overschrijft bestaande bestanden.
 
 ```bash
-bron=https://raw.githubusercontent.com/sjuppuh/project-standaard/v1/standaard
+bron=https://raw.githubusercontent.com/dennisolsthoorn/project-standaard/v1/standaard
 mkdir -p .github/workflows
 curl -fsSL "$bron/CLAUDE.md"                -o CLAUDE.md
 curl -fsSL "$bron/dependabot.yml"           -o .github/dependabot.yml

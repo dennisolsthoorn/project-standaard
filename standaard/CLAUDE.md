@@ -1,6 +1,6 @@
 # Werkafspraken voor AI-gegenereerde code
 
-Dit project volgt [project-standaard](https://github.com/sjuppuh/project-standaard). Deze regels gelden voor alle code die je schrijft of wijzigt. Twijfel je of iets mag, vraag het dan in plaats van te gokken. Kun je een regel niet naleven, meld dat dan expliciet met de reden.
+Dit project volgt [project-standaard](https://github.com/dennisolsthoorn/project-standaard). Deze regels gelden voor alle code die je schrijft of wijzigt. Twijfel je of iets mag, vraag het dan in plaats van te gokken. Kun je een regel niet naleven, meld dat dan expliciet met de reden.
 
 ## Toegankelijkheid (WCAG 2.2 AA)
 
